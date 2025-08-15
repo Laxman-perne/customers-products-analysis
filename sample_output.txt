@@ -1,0 +1,12 @@
+Example Query Results:
+
+1. Total sales per product
+Laptop - UnitsSold: 1 - Revenue: 60000
+Smartphone - UnitsSold: 1 - Revenue: 30000
+Shoes - UnitsSold: 2 - Revenue: 4000
+Watch - UnitsSold: 1 - Revenue: 5000
+
+2. Top customers by spend
+Amit Sharma - 64000
+Sarah Lee - 30000
+John Smith - 5000
